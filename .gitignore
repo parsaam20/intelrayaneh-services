@@ -1,0 +1,10 @@
+bin/
+obj/
+publish/
+data/
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.user
+.vs/
