@@ -17,6 +17,7 @@ public class LoginForm : Form
         StartPosition = FormStartPosition.CenterScreen;
         ClientSize = new Size(420, 300);
         BackColor = Theme.Background;
+        Ui.ApplyIcon(this);
         BuildUi();
     }
 

@@ -27,6 +27,26 @@ public static class Ui
     public static Font Font(float size = BaseSize, FontStyle style = FontStyle.Regular)
         => new(FontFamily, size, style);
 
+    private static Icon? _appIcon;
+    /// <summary>آیکن برنامه (از منبع تعبیه‌شدهٔ app.ico).</summary>
+    public static Icon? AppIcon()
+    {
+        if (_appIcon == null)
+        {
+            try
+            {
+                var asm = System.Reflection.Assembly.GetExecutingAssembly();
+                using var st = asm.GetManifestResourceStream("IntelRayanehServices.app.ico");
+                if (st != null) _appIcon = new Icon(st);
+            }
+            catch { }
+        }
+        return _appIcon;
+    }
+
+    /// <summary>اعمال آیکن برنامه روی یک فرم.</summary>
+    public static void ApplyIcon(Form f) { var ic = AppIcon(); if (ic != null) f.Icon = ic; }
+
     public static void ApplyRtl(Control root)
     {
         root.RightToLeft = root is FlowLayoutPanel ? RightToLeft.No : RightToLeft.Yes;

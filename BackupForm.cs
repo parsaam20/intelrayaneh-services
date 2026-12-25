@@ -16,6 +16,7 @@ public class BackupForm : Form
         StartPosition = FormStartPosition.CenterParent;
         ClientSize = new Size(520, 300);
         BackColor = Theme.Background;
+        Ui.ApplyIcon(this);
         BuildUi();
         Load += (_, _) => RefreshInfo();
     }

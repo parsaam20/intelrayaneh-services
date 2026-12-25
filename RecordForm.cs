@@ -20,6 +20,7 @@ public class RecordForm : Form
         MaximizeBox = false; MinimizeBox = false;
         StartPosition = FormStartPosition.CenterParent;
         BackColor = Theme.Background;
+        Ui.ApplyIcon(this);
         BuildUi();
         Load += (_, _) => Populate();
     }

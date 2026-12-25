@@ -26,6 +26,7 @@ public class ReceiptPreviewForm : Form
         Size = new Size(1120, 820);
         MinimumSize = new Size(900, 640);
         BackColor = Theme.Background;
+        Ui.ApplyIcon(this);
         BuildUi();
         Load += (_, _) => { LoadPrinters(); Rerender(); };
     }

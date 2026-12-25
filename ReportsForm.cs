@@ -19,6 +19,7 @@ public class ReportsForm : Form
         StartPosition = FormStartPosition.CenterParent;
         Size = new Size(1100, 680);
         BackColor = Theme.Background;
+        Ui.ApplyIcon(this);
         BuildUi();
         Load += (_, _) => Run();
     }

@@ -24,6 +24,7 @@ public class MainForm : Form
         MinimumSize = new Size(1060, 640);
         StartPosition = FormStartPosition.CenterScreen;
         BackColor = Theme.Background;
+        Ui.ApplyIcon(this);
         BuildUi();
         Load += (_, _) => { MaximizedBounds = Screen.FromControl(this).WorkingArea; Navigate("dashboard"); };
         Resize += (_, _) => UpdateMaxGlyph();

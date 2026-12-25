@@ -18,6 +18,7 @@ public class SettingsForm : Form
         Size = new Size(760, 620);
         MinimumSize = new Size(680, 520);
         BackColor = Theme.Background;
+        Ui.ApplyIcon(this);
         BuildUi();
         Load += (_, _) => LoadSettings();
     }

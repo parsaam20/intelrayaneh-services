@@ -10,6 +10,7 @@
     <AssemblyName>intelrayaneh-services</AssemblyName>
     <RootNamespace>IntelRayanehServices</RootNamespace>
     <ApplicationManifest>app.manifest</ApplicationManifest>
+    <ApplicationIcon>app.ico</ApplicationIcon>
     <Version>1.1.0</Version>
     <Product>intelrayaneh services</Product>
     <Company>intelrayaneh</Company>
@@ -29,6 +30,7 @@
 
   <ItemGroup>
     <EmbeddedResource Include="Assets\**\*" Condition="Exists('Assets')" />
+    <EmbeddedResource Include="app.ico" />
   </ItemGroup>
 
 </Project>
